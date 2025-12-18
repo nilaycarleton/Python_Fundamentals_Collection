@@ -167,27 +167,6 @@ python Part1Q2.py
 python phonetic.py
 ```
 
-## Course Context
-
-**Institution:** Carleton University  
-**Academic Period:** Year 1, Semester 1  
-**Topics:** Introductory Python Programming
-
-## Future Enhancements
-
-### `mulMatrix.py`
-- [ ] Support for floating-point numbers
-- [ ] Matrix addition and subtraction
-- [ ] Matrix transposition
-- [ ] Determinant calculation
-
-### `phonetic.py`
-- [ ] Count word frequencies
-- [ ] Sort words within each letter group
-- [ ] Export dictionary to file (JSON/CSV)
-- [ ] Handle contractions and apostrophes
-- [ ] Support for numbers and special characters
-
 ## Contributing
 
 This is a personal learning repository, but suggestions and improvements are welcome! Feel free to open an issue or submit a pull request.
